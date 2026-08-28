@@ -1,0 +1,30 @@
+634/1992 Sb. - zákon o ochraně spotřebitele
+Výběr ustanovení. Účinné znění zdrojového exportu: 2025-08-20.
+ELI: /eli/cz/sb/1992/634/2025-08-20
+
+[§ 4 odst. 1]
+(1) Obchodní praktika je nekalá, je-li v rozporu s požadavky odborné péče a podstatně narušuje nebo je způsobilá podstatně narušit ekonomické chování spotřebitele, kterému je určena, nebo který je jejímu působení vystaven, ve vztahu k výrobku nebo službě. Je-li obchodní praktika zaměřena na určitou skupinu spotřebitelů, posuzuje se podle průměrného člena této skupiny.
+
+[§ 4 odst. 3]
+(3) Nekalou obchodní praktikou se rozumí zejména klamavé konání podle § 5 nebo klamavé opomenutí podle § 5a a agresivní obchodní praktika podle § 5b. Obchodní praktiky, které se považují za nekalé za všech okolností, jsou uvedeny v příloze č. 1 a 2 tohoto zákona.
+
+[§ 4 odst. 4]
+(4) Užívání nekalé obchodní praktiky před rozhodnutím ohledně koupě, v průběhu rozhodování a po učinění rozhodnutí se zakazuje.
+
+[§ 7 odst. 1]
+(1) Prodávající je povinen zdržet se ve smlouvách uzavíraných se spotřebitelem užití zneužívajícího ujednání podle § 1814 odst. 1 občanského zákoníku. Ustanovení věty první se použije pro smluvní ujednání, které bylo prodávajícím sepsáno předem, a spotřebitel proto nemohl jeho obsah jakkoli ovlivnit.
+
+[§ 13 odst. 1]
+(1) Prodávající je povinen spotřebitele řádně informovat o rozsahu, podmínkách a způsobu uplatnění práva z vadného plnění (dále jen „reklamace“), spolu s údaji o tom, kde lze reklamaci uplatnit.
+
+[§ 13 odst. 2]
+(2) Při prodeji výrobků nebo poskytování služeb mimo ohlášenou provozovnu je prodávající povinen k informacím podle odstavce 1 poskytnout v písemné formě název nebo jméno a adresu prodávajícího, u něhož může spotřebitel po ukončení takového prodeje výrobků nebo poskytování služeb uplatnit reklamaci.
+
+[§ 14 odst. 1]
+(1) Prodávající informuje spotřebitele jasným, srozumitelným a snadno dostupným způsobem o subjektu mimosoudního řešení spotřebitelských sporů, který je pro daný typ nabízeného, prodávaného, poskytovaného nebo zprostředkovaného výrobku nebo služby věcně příslušný. Informace musí zahrnovat též internetovou adresu tohoto subjektu.
+
+[§ 14 odst. 2]
+(2) V případě sporu mezi spotřebitelem a prodávajícím, který se nepodařilo mezi stranami urovnat přímo, poskytne prodávající spotřebiteli informace uvedené v odstavci 1 v listinné podobě nebo na jiném trvalém nosiči dat.
+
+[§ 20d]
+Spotřebitel má podle tohoto zákona právo na mimosoudní řešení sporu ze spotřebitelské smlouvy (dále jen „spotřebitelský spor“), dochází-li k plnění na území České republiky; v ostatních případech jen tehdy, souvisí-li plnění s podnikatelskou činností provozovanou na území České republiky. Zákon dále stanoví výjimky.

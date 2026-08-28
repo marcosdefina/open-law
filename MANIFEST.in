@@ -1,0 +1,11 @@
+include AGENTS.md CONTRIBUTING.md LICENSE README.md SECURITY.md
+recursive-include .github/agents *.agent.md
+recursive-include .github/skills SKILL.md
+include .github/copilot-instructions.md
+recursive-include .github/workflows *.yml
+recursive-include .agents/skills SKILL.md
+recursive-include .vscode *.json
+recursive-include docs *.md
+recursive-include packs *.json *.jsonl *.md *.txt
+recursive-include schemas *.json
+recursive-include tests *.py *.json *.jsonl *.txt

@@ -1,0 +1,33 @@
+89/2012 Sb. - občanský zákoník
+Výběr ustanovení o spotřebitelských smlouvách. Účinné znění zdrojového exportu: 2026-01-01.
+ELI: /eli/cz/sb/2012/89/2026-01-01
+
+[§ 1810]
+Ustanovení tohoto dílu se použijí na smlouvy, které se spotřebitelem uzavírá podnikatel (dále jen „spotřebitelské smlouvy“) a na závazky z nich vzniklé.
+
+[§ 1811 odst. 1]
+(1) Veškerá sdělení vůči spotřebiteli musí podnikatel učinit jasně a srozumitelně v jazyce, ve kterém se uzavírá smlouva.
+
+[§ 1811 odst. 2]
+(2) Směřuje-li jednání stran k uzavření smlouvy a tyto skutečnosti nejsou zřejmé ze souvislostí, sdělí podnikatel spotřebiteli v dostatečném předstihu před uzavřením smlouvy nebo před tím, než spotřebitel učiní závaznou nabídku
+a) údaje o své totožnosti, adresu sídla, telefonní číslo a, existuje-li, pak adresu pro doručování elektronické pošty,
+b) označení zboží nebo služby a popis jejich hlavních vlastností v rozsahu odpovídajícím použitému prostředku komunikace a povaze zboží nebo služby,
+c) celkovou cenu zboží nebo služby včetně všech daní, poplatků a jiných obdobných peněžitých plnění, a pokud povaha zboží nebo služby neumožňuje tuto cenu rozumně určit předem, způsob jejího výpočtu,
+d) způsob platby, způsob a čas dodání nebo plnění a případně pravidla vyřizování stížností,
+f) údaj o existenci práv z vadného plnění, případně také o záruce za jakost, poprodejním servisu a jejich podmínkách,
+g) údaj o době trvání závazku a podmínky ukončení závazku, má-li být smlouva uzavřena na dobu neurčitou, nebo má-li být závazek automaticky prodlužován.
+
+[§ 1812 odst. 1]
+(1) Lze-li obsah smlouvy vyložit různým způsobem, použije se výklad pro spotřebitele nejpříznivější.
+
+[§ 1812 odst. 2]
+(2) K ujednáním odchylujícím se v neprospěch spotřebitele od ustanovení zákona stanovených k ochraně spotřebitele se nepřihlíží. To platí i v případě, že se spotřebitel vzdá zvláštního práva, které mu zákon poskytuje.
+
+[§ 1813 odst. 1]
+(1) Zneužívající jsou ujednání, která zakládají v rozporu s požadavkem poctivosti významnou nerovnováhu práv nebo povinností stran v neprospěch spotřebitele. To neplatí pro ujednání o hlavním předmětu závazku ani pro posouzení přiměřenosti vzájemného plnění, pokud jsou spotřebiteli poskytnuty jasným a srozumitelným způsobem.
+
+[§ 1815]
+Ke zneužívajícímu ujednání se nepřihlíží, ledaže se jej spotřebitel dovolá.
+
+[§ 1817]
+Podnikatel nesmí po spotřebiteli požadovat další platbu, než kterou je spotřebitel povinen uhradit na základě hlavního smluvního závazku, pokud spotřebitel nedal k této další platbě před uzavřením smlouvy výslovný souhlas. Z předem připraveného nastavení, které by spotřebitel musel odmítnout, nelze výslovný souhlas dovodit.

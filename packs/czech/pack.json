@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "id": "czech",
+  "name": "Czech Republic",
+  "jurisdiction_code": "CZ",
+  "language": "cs",
+  "secondary_languages": ["en"],
+  "coverage": "verified-focus",
+  "effective_as_of": "2026-01-01",
+  "root_node_ids": ["cz"],
+  "context_layers": [
+    "context/L0-OVERVIEW.md",
+    "context/L1-DOMAINS.md",
+    "context/L2-TOPIC-NAVIGATOR.md",
+    "context/L3-SECTION-CHEATSHEET.md"
+  ],
+  "evaluation_files": ["evals/routing.jsonl"],
+  "adapters": [
+    {
+      "id": "esbirka",
+      "type": "official-open-data",
+      "base_url": "https://www.e-sbirka.cz",
+      "purpose": "Current and versioned Czech legislation"
+    }
+  ]
+}

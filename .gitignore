@@ -1,0 +1,9 @@
+/.venv/
+/.generated/
+/build/
+/dist/
+*.egg-info/
+matters/
+__pycache__/
+*.py[cod]
+.DS_Store

@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:open-law:schema:matter",
+  "title": "Private Legal Matter Workspace",
+  "type": "object",
+  "required": ["schema_version", "id", "jurisdiction", "created_at", "privacy"],
+  "properties": {
+    "schema_version": {"const": "1.0"},
+    "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]{1,63}$"},
+    "jurisdiction": {"type": "string", "minLength": 1},
+    "created_at": {"type": "string", "format": "date-time"},
+    "privacy": {"const": "private-by-default"}
+  },
+  "additionalProperties": false
+}

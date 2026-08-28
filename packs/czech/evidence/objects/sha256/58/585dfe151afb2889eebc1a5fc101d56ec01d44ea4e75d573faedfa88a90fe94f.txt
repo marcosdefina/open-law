@@ -1,0 +1,75 @@
+89/2012 Sb. - občanský zákoník
+Výběr ustanovení o nájmu. Účinné znění zdrojového exportu: 2026-01-01.
+ELI: /eli/cz/sb/2012/89/2026-01-01
+
+[§ 2205]
+Nájemní smlouva pronajímatele zavazuje
+a) přenechat věc nájemci tak, aby ji mohl užívat k ujednanému nebo obvyklému účelu,
+b) udržovat věc v takovém stavu, aby mohla sloužit tomu užívání, pro které byla pronajata,
+c) zajistit nájemci nerušené užívání věci po dobu nájmu.
+
+[§ 2208 odst. 1]
+(1) Oznámí-li nájemce řádně a včas pronajímateli vadu věci, kterou má pronajímatel odstranit, a neodstraní-li pronajímatel vadu bez zbytečného odkladu, takže nájemce může věc užívat jen s obtížemi, má nájemce právo na přiměřenou slevu z nájemného nebo může provést opravu také sám a požadovat náhradu účelně vynaložených nákladů. Ztěžuje-li však vada zásadním způsobem užívání, nebo znemožňuje-li zcela užívání, má nájemce právo na prominutí nájemného nebo může nájem vypovědět bez výpovědní doby.
+
+[§ 2208 odst. 2]
+(2) Nájemce má právo započíst si to, co může podle odstavce 1 žádat od pronajímatele, až do výše nájemného za jeden měsíc; je-li doba nájmu kratší, až do výše nájemného.
+
+[§ 2208 odst. 3]
+(3) Neuplatní-li nájemce právo podle odstavce 1 do šesti měsíců ode dne, kdy vadu zjistil nebo mohl zjistit, soud mu je nepřizná, namítne-li pronajímatel jeho opožděné uplatnění.
+
+[§ 2242 odst. 1]
+(1) Není-li ujednána doba, kdy pronajímatel zpřístupní nájemci byt způsobilý k nastěhování a obývání, zpřístupní pronajímatel nájemci byt prvního dne měsíce následujícího po dni, kdy smlouva nabyla účinnosti. Byt je zpřístupněn, obdržel-li nájemce klíče a nebrání-li mu nic v přístupu do bytu.
+
+[§ 2242 odst. 2]
+(2) Pronajímatel se může s nájemcem dohodnout, že k obývání bude předán byt, který není způsobilý k obývání. Takové ujednání je platné, jen jsou-li zároveň ujednána zvláštní práva a povinnosti plynoucí ze zvláštní povahy bytu, včetně výše a způsobu úhrady nákladů na provedení nutných úprav.
+
+[§ 2243]
+Byt je způsobilý k nastěhování a obývání, odpovídá-li ujednáním ve smlouvě, a není-li nic ujednáno, je byt způsobilý k nastěhování a obývání, pokud je čistý a ve stavu, který se obvykle považuje za dobrý, a pokud je zajištěno poskytování nezbytných plnění spojených s užíváním bytu nebo s ním souvisících.
+
+[§ 2244 odst. 1]
+(1) Není-li v ujednanou dobu byt způsobilý k nastěhování a obývání nebo je-li byt ve stavu, který neodpovídá sdělení pronajímatele, má nájemce právo odmítnout se nastěhovat. Nastěhuje-li se, má právo požadovat na pronajímateli splnění smlouvy; neučiní-li tak bez zbytečného odkladu, jeho právo zaniká.
+
+[§ 2244 odst. 2]
+(2) Znal-li nájemce stav bytu již při uzavření smlouvy, ustanovení odstavce 1 se nepoužije. To platí i v případě, že nájemce stav bytu při uzavření smlouvy neznal, protože si jej neprohlédl, ačkoli pronajímatel včas a řádně vyzval nájemce k prohlídce.
+
+[§ 2257 odst. 1]
+(1) Pronajímatel udržuje po dobu nájmu byt a dům ve stavu způsobilém k užívání.
+
+[§ 2257 odst. 2]
+(2) Nájemce provádí a hradí pouze běžnou údržbu a drobné opravy související s užíváním bytu.
+
+[§ 2264 odst. 1]
+(1) Zjistí-li nájemce v bytě poškození nebo vadu, které je třeba bez prodlení odstranit, oznámí to ihned pronajímateli; jinou vadu nebo poškození, které brání obvyklému bydlení, oznámí pronajímateli bez zbytečného odkladu.
+
+[§ 2264 odst. 2]
+(2) Nájemce učiní podle svých možností to, co lze očekávat, aby poškozením nebo vadou, které je třeba bez prodlení odstranit, nevznikla další škoda. Nájemce má právo na náhradu nákladů účelně vynaložených při zabránění vzniku další škody, ledaže poškození nebo vada byly způsobeny okolnostmi, za které nájemce odpovídá.
+
+[§ 2265 odst. 1]
+(1) Pronajímatel odstraní poškození nebo vadu v přiměřené době poté, co mu nájemce poškození nebo vadu oznámil.
+
+[§ 2265 odst. 2]
+(2) Neodstraní-li pronajímatel poškození nebo vadu bez zbytečného odkladu a řádně, může poškození nebo vadu odstranit nájemce a žádat náhradu odůvodněných nákladů, popřípadě slevu z nájemného, ledaže poškození nebo vada nejsou podstatné.
+
+[§ 2265 odst. 3]
+(3) Neoznámí-li nájemce pronajímateli poškození nebo vadu bez zbytečného odkladu poté, co je měl a mohl při řádné péči zjistit, nemá právo na náhradu nákladů; odstraní-li poškození nebo vadu sám, nemá právo ani na slevu z nájemného.
+
+[§ 2285]
+Pokračuje-li nájemce v užívání bytu po dobu alespoň tří měsíců po dni, kdy měl nájem bytu skončit, a pronajímatel nevyzve v této době nájemce, aby byt opustil, platí, že je nájem znovu ujednán na tutéž dobu, na jakou byl ujednán dříve, nejvýše ale na dobu dvou let; to neplatí, ujednají-li si strany něco jiného. Výzva vyžaduje písemnou formu.
+
+[§ 2286 odst. 1]
+(1) Výpověď nájmu vyžaduje písemnou formu a musí dojít druhé straně. Výpovědní doba běží od prvního dne kalendářního měsíce následujícího poté, co výpověď došla druhé straně.
+
+[§ 2286 odst. 2]
+(2) Vypoví-li nájem pronajímatel, poučí nájemce o jeho právu vznést proti výpovědi námitky a navrhnout přezkoumání oprávněnosti výpovědi soudem, jinak je výpověď neplatná.
+
+[§ 2290]
+Nájemce má právo podat návrh soudu, aby přezkoumal, zda je výpověď oprávněná, do dvou měsíců ode dne, kdy mu výpověď došla.
+
+[§ 2291 odst. 1]
+(1) Poruší-li nájemce svou povinnost zvlášť závažným způsobem, má pronajímatel právo vypovědět nájem bez výpovědní doby a požadovat, aby mu nájemce bez zbytečného odkladu byt odevzdal, nejpozději však do jednoho měsíce od skončení nájmu.
+
+[§ 2291 odst. 2]
+(2) Nájemce porušuje svou povinnost zvlášť závažným způsobem, zejména nezaplatil-li nájemné a náklady na služby za dobu alespoň tří měsíců, poškozuje-li byt nebo dům závažným nebo nenapravitelným způsobem, způsobuje-li jinak závažné škody nebo obtíže pronajímateli nebo osobám, které v domě bydlí nebo užívá-li neoprávněně byt jiným způsobem nebo k jinému účelu, než bylo ujednáno.
+
+[§ 2291 odst. 3]
+(3) Neuvede-li pronajímatel ve výpovědi, v čem spatřuje zvlášť závažné porušení nájemcovy povinnosti, nebo nevyzve-li před doručením výpovědi nájemce, aby v přiměřené době odstranil své závadné chování, popřípadě odstranil protiprávní stav, k výpovědi se nepřihlíží.

@@ -1,0 +1,6 @@
+{"id":"xx","kind":"jurisdiction","level":0,"title":"Example Jurisdiction","summary":"Top-level legal system map.","parent_id":null,"child_ids":["xx.private"]}
+{"id":"xx.private","kind":"domain","level":1,"title":"Private law","summary":"Private legal relationships.","parent_id":"xx","child_ids":["xx.private.housing"]}
+{"id":"xx.private.housing","kind":"topic","level":2,"title":"Housing","summary":"Housing rules.","parent_id":"xx.private","child_ids":["xx.private.housing.repairs"]}
+{"id":"xx.private.housing.repairs","kind":"rule","level":3,"title":"Repair duty","summary":"The provider must repair covered defects.","parent_id":"xx.private.housing","child_ids":["xx.act-1"]}
+{"id":"xx.act-1","kind":"authority","level":4,"title":"Example Act","summary":"Primary statutory authority.","parent_id":"xx.private.housing.repairs","child_ids":["xx.act-1.s1"]}
+{"id":"xx.act-1.s1","kind":"provision","level":5,"title":"Section 1","summary":"Exact rule text.","parent_id":"xx.act-1","child_ids":[],"citations":[{"source_id":"xx-act-1","locator":"section 1","anchors":["Section 1."]}]}

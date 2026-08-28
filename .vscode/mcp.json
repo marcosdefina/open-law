@@ -1,0 +1,13 @@
+{
+  "servers": {
+    "open-law": {
+      "type": "stdio",
+      "command": "uv",
+      "args": ["run", "--extra", "mcp", "open-law-mcp"],
+      "env": {
+        "OPEN_LAW_PACKS_DIR": "${workspaceFolder}/packs",
+        "OPEN_LAW_INDEX_DIR": "${workspaceFolder}/.generated"
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{"id":"repair-rent-relief","query":"Landlord delayed boiler repair and tenant wants rent reduction","expected_node_id":"cz.private.tenancy.repair-duty.s2208"}
+{"id":"service-documents","query":"Tenant needs supporting invoices and wants to object to an opaque service statement","expected_node_id":"cz.private.housing-services.documents.s8"}
+{"id":"continued-use-renewal","query":"Fixed term apartment lease expired but tenant stayed for three months","expected_node_id":"cz.private.tenancy.renewal.s2285"}
+{"id":"extra-consumer-fee","query":"Business added a hidden extra fee without consumer consent","expected_node_id":"cz.private.consumer-contracts.extra-payment.s1817"}
+{"id":"consumer-adr","query":"Out of court resolution of a consumer dispute","expected_node_id":"cz.private.consumer-protection.adr.s14-20d"}
+{"id":"immediate-termination","query":"Landlord immediate termination without warning or chance to cure","expected_node_id":"cz.private.tenancy.termination.s2286-2291"}

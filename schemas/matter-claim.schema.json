@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:open-law:schema:matter-claim",
+  "title": "Matter Claim Record",
+  "type": "object",
+  "required": ["id", "state", "text", "evidence_ids"],
+  "properties": {
+    "id": {"type": "string", "minLength": 1},
+    "state": {"enum": ["candidate", "supported", "contested", "rejected", "resolved"]},
+    "text": {"type": "string", "minLength": 1},
+    "evidence_ids": {"type": "array", "items": {"type": "string", "minLength": 1}},
+    "authority_node_ids": {"type": "array", "items": {"type": "string", "minLength": 1}}
+  },
+  "additionalProperties": false
+}

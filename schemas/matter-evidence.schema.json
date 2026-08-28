@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:open-law:schema:matter-evidence",
+  "title": "Matter Evidence Record",
+  "type": "object",
+  "required": ["id", "title", "kind", "captured_at", "original_filename", "media_type", "content_path", "sha256", "byte_size"],
+  "properties": {
+    "id": {"type": "string", "minLength": 1},
+    "title": {"type": "string", "minLength": 1},
+    "kind": {"type": "string", "minLength": 1},
+    "occurred_at": {
+      "anyOf": [
+        {"type": "string", "format": "date"},
+        {"type": "string", "format": "date-time"},
+        {"type": "null"}
+      ]
+    },
+    "captured_at": {"type": "string", "format": "date-time"},
+    "original_filename": {"type": "string", "minLength": 1},
+    "media_type": {"type": "string", "pattern": "^[A-Za-z0-9.+-]+/[A-Za-z0-9.+-]+$"},
+    "content_path": {"type": "string", "minLength": 1},
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "byte_size": {"type": "integer", "minimum": 0}
+  },
+  "additionalProperties": false
+}
